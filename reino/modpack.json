@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "publishedAt": "2026-11-25T20:08:48.853Z",
+  "version": 2,
+  "publishedAt": "2026-12-13T22:46:07.708Z",
   "minecraft": "1.21.1",
   "loader": {
     "name": "neoforge",
@@ -9,117 +9,36 @@
   },
   "minLauncher": null,
   "overrides": {
-    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-0cb2ec36844d.zip",
-    "sha1": "1d0bc8bc80729b7cffabf03cae2dd57b1c66d6b5",
-    "contentSha": "0cb2ec36844d9d8e5b355fef114f7aa4579e37d3",
-    "files": 260
+    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-b7edf7d0c8a6.zip",
+    "sha1": "21d236d630ab6b3ddbe0f450f2d2cce78076aa83",
+    "contentSha": "b7edf7d0c8a6dcde16f77d4b1f5622b208b1d9e2",
+    "files": 268
   },
   "changelog": {
-    "note": "",
+    "note": "Modpack renovado: se retira Diorama (el minimapa que bajaba los FPS) junto a otros 16 mods, y llegan los carros de AstikorCarts, Create: Sky y las olas de Realistic Waves.",
     "added": [
-      "[EMF] Entity Model Features [Fabric & Forge]",
-      "[ETF] Entity Texture Features - [Fabric & Forge]",
-      "[Let's Do] Beachparty",
-      "Accessories",
-      "Advancement Plaques [Neo/Forge]",
-      "Alex's Delight",
-      "Alex's Mobs (Unofficial Port)",
+      "AstikorCarts Redux",
+      "Create: Sky",
+      "Realistic Waves"
+    ],
+    "removed": [
       "Another Furniture",
-      "AppleSkin",
-      "Aquaculture 2",
-      "Architectury API",
-      "Artifacts",
-      "Balm",
-      "Better Tridents",
-      "Biomes O' Plenty",
       "Carry On",
-      "Chat Heads",
-      "Cinematic Interactions",
       "Citadel",
-      "Citadel (Unofficial Port)",
-      "Cluttered",
-      "Collective",
-      "Comforts",
-      "Corail Tombstone",
-      "Cozy CIT: Furniture Comes Alive",
-      "Curios API",
-      "CustomNPCs-Unofficial",
       "Cyclops Core",
-      "Diegesis",
       "Diorama",
-      "Double Doors",
-      "Easy Magic",
-      "Ecologics",
-      "Embeddium",
-      "EMF Compat: Core",
       "EvilCraft",
-      "FallingTree",
-      "FancyMenu",
-      "Fantasy Armor (Medieval Series)",
-      "Fantasy Armor: Arm Fix",
-      "Farmer's Delight",
-      "forgified-fabric-api-0.116.15+2.3.6+1.21.1",
-      "Framework",
-      "GeckoLib",
-      "GlitchCore",
-      "Golem Overhaul",
-      "Hands-On Delight",
-      "Hands-On Delight Addition",
       "Hands-On Furniture",
-      "Hexerei",
-      "Iceberg [Neo/Forge]",
-      "Interactive Foliage",
-      "Item Highlighter [Neo/Forge]",
       "Jade 🔍",
       "Jauml",
-      "Just Enough Items (JEI)",
-      "Kaleidoscope Cookery",
-      "Kaleidoscope: Immersive Eating",
-      "Konkrete",
-      "Legendary Tooltips [Neo/Forge]",
-      "Lithostitched",
-      "Lookin' Sharp",
-      "Macaw's Doors",
-      "Macaw's Fences and Walls",
-      "Macaw's Windows",
-      "MCA Reborn [Fabric/Forge]",
-      "Melody",
-      "Mermod (NeoForge)",
-      "MezzConfig",
-      "Moonlight Lib",
       "Mouse Tweaks",
-      "MrCrayfish's Furniture Mod: Refurbished",
-      "Not Enough Animations",
-      "One Enough Lib",
-      "oωo (owo-lib)",
-      "Perry´s Decorations 2",
-      "playerAnimator",
-      "Prism [Neo/Forge]",
-      "Puzzles Lib",
       "Remnants | Skills and Powers",
-      "Resourceful Config",
-      "Resourceful Lib",
-      "Saint's Dragons - Unofficial Ivy Reskin & Dialogue",
-      "Simple Voice Chat",
       "Sodium/Embeddium Dynamic Lights",
-      "Sophisticated Backpacks",
-      "Sophisticated Core",
-      "Sound Physics Remastered",
-      "Supplementaries",
-      "SWAY API",
-      "TerraBlender (NeoForge)",
-      "Terralith",
       "Toni's Immersive Lanterns",
-      "Touch'n Motion",
-      "TrashSlot",
-      "TxniLib",
       "Wavify",
-      "Waystones",
-      "YetAnotherConfigLib",
       "YUNG's API (NeoForge) [1.20.4-1.21.1 ONLY]",
       "YUNG's Better Mineshafts (NeoForge) [1.20.4 - 1.21.1 ONLY]"
     ],
-    "removed": [],
     "updated": [],
     "loaderChanged": false,
     "config": true
@@ -182,14 +101,6 @@
       "projectId": 1415721
     },
     {
-      "file": "another_furniture-neoforge-4.0.3.jar",
-      "name": "Another Furniture",
-      "sha1": "36e2b147d86c31262bf8f7c571aeea683d71173d",
-      "size": 2422436,
-      "url": "https://edge.forgecdn.net/files/8955/672/another_furniture-neoforge-4.0.3.jar",
-      "projectId": 610492
-    },
-    {
       "file": "appleskin-neoforge-mc1.21-3.0.9.jar",
       "name": "AppleSkin",
       "sha1": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
@@ -222,6 +133,14 @@
       "projectId": 312353
     },
     {
+      "file": "astikorcartsredux-1.2.4.jar",
+      "name": "AstikorCarts Redux",
+      "sha1": "aaede46046d3989a5f58ccf00466e186119f54bd",
+      "size": 576717,
+      "url": "https://edge.forgecdn.net/files/8590/778/astikorcartsredux-1.2.4.jar",
+      "projectId": 916493
+    },
+    {
       "file": "balm-neoforge-1.21.1-21.0.67.jar",
       "name": "Balm",
       "sha1": "68c95ca8a6a87d26199d43ff6978bc94949329e3",
@@ -246,14 +165,6 @@
       "projectId": 220318
     },
     {
-      "file": "carryon-neoforge-1.21.1-2.2.6.13.jar",
-      "name": "Carry On",
-      "sha1": "2ceb0d9284525b6cb2a214c88cf6511cab91f601",
-      "size": 361486,
-      "url": "https://edge.forgecdn.net/files/8512/888/carryon-neoforge-1.21.1-2.2.6.13.jar",
-      "projectId": 274259
-    },
-    {
       "file": "chat_heads-0.15.7-neoforge-1.21.jar",
       "name": "Chat Heads",
       "sha1": "536b2af675229d2a33eb4cf5afbe7148a62d5f3f",
@@ -268,14 +179,6 @@
       "size": 1009597,
       "url": "https://edge.forgecdn.net/files/9220/261/CinematicInteraction-NeoForge-1.21.1-0.18.2.jar",
       "projectId": 1743441
-    },
-    {
-      "file": "citadel-2.7.1-1.21.1.jar",
-      "name": "Citadel",
-      "sha1": "9d7873f74b418f4f83adf2ae41af75d2e8217cd6",
-      "size": 3033076,
-      "url": "https://edge.forgecdn.net/files/8458/935/citadel-2.7.1-1.21.1.jar",
-      "projectId": 331936
     },
     {
       "file": "citadel-1.21.1-2.7.6.jar",
@@ -327,6 +230,14 @@
       "projectId": 1659745
     },
     {
+      "file": "createsky-0.1.2.jar",
+      "name": "Create: Sky",
+      "sha1": "f63505a620ea2ff05e9eddc1f57a9dd66ce8f7ce",
+      "size": 128209,
+      "url": "https://edge.forgecdn.net/files/9772/735/createsky-0.1.2.jar",
+      "projectId": 1809901
+    },
+    {
       "file": "curios-neoforge-9.5.1+1.21.1.jar",
       "name": "Curios API",
       "sha1": "418fcd42e3a7844c9bdc71c9b6401fdb3894e0c4",
@@ -343,28 +254,12 @@
       "projectId": 1052708
     },
     {
-      "file": "cyclopscore-1.21.1-neoforge-1.30.1.jar",
-      "name": "Cyclops Core",
-      "sha1": "e6241bbce9c59cfd46602b35a435cba1267aa13b",
-      "size": 1163235,
-      "url": "https://edge.forgecdn.net/files/9383/688/cyclopscore-1.21.1-neoforge-1.30.1.jar",
-      "projectId": 232758
-    },
-    {
       "file": "diegesis-neoforge-1.21.1-1.0.0-beta.19.3.jar",
       "name": "Diegesis",
       "sha1": "9e54660fcfe0494f5747e6e5c35f83fff4787be8",
       "size": 1267066,
       "url": "https://edge.forgecdn.net/files/9806/965/diegesis-neoforge-1.21.1-1.0.0-beta.19.3.jar",
       "projectId": 1790227
-    },
-    {
-      "file": "diorama-0.9.0-neoforge-1.21.1.jar",
-      "name": "Diorama",
-      "sha1": "74de239a8158a6d713321e8d4a1441f0b2fb5726",
-      "size": 1288272,
-      "url": "https://edge.forgecdn.net/files/9545/990/diorama-0.9.0-neoforge-1.21.1.jar",
-      "projectId": 1748961
     },
     {
       "file": "doubledoors-1.21.1-7.5.jar",
@@ -405,14 +300,6 @@
       "size": 188553,
       "url": "https://edge.forgecdn.net/files/9524/632/emf_compat_core_neoforge_1.21.1_2.4.0.jar",
       "projectId": 1605113
-    },
-    {
-      "file": "evilcraft-1.21.1-neoforge-1.2.100.jar",
-      "name": "EvilCraft",
-      "sha1": "3e67af2628581388a52f03e3ccd6d638d8902640",
-      "size": 2854369,
-      "url": "https://edge.forgecdn.net/files/9383/609/evilcraft-1.21.1-neoforge-1.2.100.jar",
-      "projectId": 74610
     },
     {
       "file": "FallingTree-1.21.1-1.21.1.11.jar",
@@ -460,7 +347,7 @@
       "sha1": "1fe1ca9f440cd30c86186e42505694b70ececc11",
       "size": 5612888,
       "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/1fe1ca9f44-forgified-fabric-api-0.116.15_2.3.6_1.21.1.jar",
-      "projectId": null,
+      "projectId": -1,
       "hosted": true
     },
     {
@@ -505,19 +392,11 @@
     },
     {
       "file": "HandsOnDelight-Additions-1.0.0.jar",
-      "name": "Hands-On Delight Addition",
+      "name": "Hands-On Delight Addition [No longer Updated]",
       "sha1": "a8c2cbf086bf2fec9cecec8503038e12402554d9",
       "size": 152061,
       "url": "https://edge.forgecdn.net/files/9566/731/HandsOnDelight-Additions-1.0.0.jar",
       "projectId": 1799430
-    },
-    {
-      "file": "handson_furniture-neoforge-1.21.1-1.2.1.jar",
-      "name": "Hands-On Furniture",
-      "sha1": "f7d96c96528933e9b9eefb2d05715240c68c2fe4",
-      "size": 438993,
-      "url": "https://edge.forgecdn.net/files/9728/673/handson_furniture-neoforge-1.21.1-1.2.1.jar",
-      "projectId": 1809763
     },
     {
       "file": "hexerei-0.5.0.3.jar",
@@ -551,22 +430,6 @@
       "size": 30417,
       "url": "https://edge.forgecdn.net/files/5591/15/Highlighter-1.21-neoforge-1.1.11.jar",
       "projectId": 521590
-    },
-    {
-      "file": "Jade-1.21.1-NeoForge-15.10.6.jar",
-      "name": "Jade 🔍",
-      "sha1": "88ee316e68900080b017f60c12162e2731924cf8",
-      "size": 726853,
-      "url": "https://edge.forgecdn.net/files/8591/319/Jade-1.21.1-NeoForge-15.10.6.jar",
-      "projectId": 324717
-    },
-    {
-      "file": "jauml-neoforge-1.21.1-3.0.0.jar",
-      "name": "Jauml",
-      "sha1": "7ed575555d2f0c057012be2a4ab589db7a07f67f",
-      "size": 96107,
-      "url": "https://edge.forgecdn.net/files/9298/19/jauml-neoforge-1.21.1-3.0.0.jar",
-      "projectId": 1281310
     },
     {
       "file": "jei-1.21.1-neoforge-19.64.0.455.jar",
@@ -689,14 +552,6 @@
       "projectId": 499980
     },
     {
-      "file": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
-      "name": "Mouse Tweaks",
-      "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
-      "size": 73938,
-      "url": "https://edge.forgecdn.net/files/5637/846/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
-      "projectId": 60089
-    },
-    {
       "file": "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
       "name": "MrCrayfish's Furniture Mod: Refurbished",
       "sha1": "6c209e6b755ff26218efd55aedf2dea49183d29b",
@@ -762,12 +617,12 @@
       "projectId": 495476
     },
     {
-      "file": "remnants-skills-and-powers-neoforge-1.21.1-2.0.2.jar",
-      "name": "Remnants | Skills and Powers",
-      "sha1": "47222b14208fad072f525a67744cf5af78713acc",
-      "size": 616220,
-      "url": "https://edge.forgecdn.net/files/9418/493/remnants-skills-and-powers-neoforge-1.21.1-2.0.2.jar",
-      "projectId": 1228643
+      "file": "whitecap-neoforge-1.21.1.jar",
+      "name": "Realistic Waves",
+      "sha1": "05d60e9be3bdd30e5a889ec2f352139b011974cd",
+      "size": 2062323,
+      "url": "https://edge.forgecdn.net/files/10180/622/whitecap-neoforge-1.21.1.jar",
+      "projectId": 1616111
     },
     {
       "file": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
@@ -800,14 +655,6 @@
       "size": 4918442,
       "url": "https://edge.forgecdn.net/files/8601/207/voicechat-neoforge-1.21.1-2.6.22.jar",
       "projectId": 416089
-    },
-    {
-      "file": "sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar",
-      "name": "Sodium/Embeddium Dynamic Lights",
-      "sha1": "02e9bc7ba28147cdf2d608ecf4f2c1eab34b4652",
-      "size": 299353,
-      "url": "https://edge.forgecdn.net/files/6044/477/sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar",
-      "projectId": 551736
     },
     {
       "file": "sophisticatedbackpacks-1.21.1-3.26.21.2249.jar",
@@ -866,14 +713,6 @@
       "projectId": 513688
     },
     {
-      "file": "immersivelanterns-neoforge-1.0.6-1.21.1.jar",
-      "name": "Toni's Immersive Lanterns",
-      "sha1": "5315b3323b83130123f69b1b3bfc777376e4961f",
-      "size": 207004,
-      "url": "https://edge.forgecdn.net/files/6052/947/immersivelanterns-neoforge-1.0.6-1.21.1.jar",
-      "projectId": 1116812
-    },
-    {
       "file": "touch_n_motion_neoforge_1.21.1_1.0.5.jar",
       "name": "Touch'n Motion",
       "sha1": "888c6175492105f4df7be86ad5bc0fb65332064e",
@@ -898,14 +737,6 @@
       "projectId": 1104882
     },
     {
-      "file": "wavify-1.2.1-1.21.1-neoforge.jar",
-      "name": "Wavify",
-      "sha1": "635e1cb8e5ba1b96dd8eaf3570fc110bb9335f78",
-      "size": 1729818,
-      "url": "https://edge.forgecdn.net/files/9174/167/wavify-1.2.1-1.21.1-neoforge.jar",
-      "projectId": 1547083
-    },
-    {
       "file": "waystones-neoforge-1.21.1-21.1.46.jar",
       "name": "Waystones",
       "sha1": "75718161662d9ec957ba22e10e497788ec1687ba",
@@ -920,22 +751,6 @@
       "size": 1118651,
       "url": "https://edge.forgecdn.net/files/7437/845/yet_another_config_lib_v3-3.8.2%2b1.21.1-neoforge.jar",
       "projectId": 667299
-    },
-    {
-      "file": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
-      "name": "YUNG's API (NeoForge) [1.20.4-1.21.1 ONLY]",
-      "sha1": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
-      "size": 413763,
-      "url": "https://edge.forgecdn.net/files/8894/736/YungsApi-1.21.1-NeoForge-5.1.9.jar",
-      "projectId": 1015100
-    },
-    {
-      "file": "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
-      "name": "YUNG's Better Mineshafts (NeoForge) [1.20.4 - 1.21.1 ONLY]",
-      "sha1": "6a14e1d8201f068ca87ef8333e471c5378955906",
-      "size": 493967,
-      "url": "https://edge.forgecdn.net/files/5812/193/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
-      "projectId": 1015096
     }
   ]
 }
