@@ -11,5 +11,15 @@
     "¡Que viva el rey!",
     "Andalucia > Madrid"
   ],
-  "news": []
+  "news": [
+    {
+      "id": "mxqp2auc",
+      "title": "Empieza la construcción del mundo",
+      "date": "2026-12-16",
+      "tag": "Novedad",
+      "icon": "anvil",
+      "body": "Mis esclavos van a construir el mundo mientras yo hago el modo historia, uwu.",
+      "sign": "- El Consejo de Bujarrillas"
+    }
+  ]
 }
