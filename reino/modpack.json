@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "publishedAt": "2026-12-13T22:46:07.708Z",
+  "version": 3,
+  "publishedAt": "2026-12-16T20:51:32.500Z",
   "minecraft": "1.21.1",
   "loader": {
     "name": "neoforge",
@@ -9,35 +9,21 @@
   },
   "minLauncher": null,
   "overrides": {
-    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-b7edf7d0c8a6.zip",
-    "sha1": "21d236d630ab6b3ddbe0f450f2d2cce78076aa83",
-    "contentSha": "b7edf7d0c8a6dcde16f77d4b1f5622b208b1d9e2",
-    "files": 268
+    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-02375a55c0fc.zip",
+    "sha1": "1232f234da149d2353c1f22244b48da38715dd9a",
+    "contentSha": "02375a55c0fc005946b4eb9edb3a033e02173378",
+    "files": 290
   },
   "changelog": {
-    "note": "Modpack renovado: se retira Diorama (el minimapa que bajaba los FPS) junto a otros 16 mods, y llegan los carros de AstikorCarts, Create: Sky y las olas de Realistic Waves.",
+    "note": "¡Zarpan los barcos! Llegan Small Ships para navegar el archipiélago y los dragones de Book of Dragons (con FAUNA Engine). Se retiran MCA Reborn y Saint's Dragons.",
     "added": [
-      "AstikorCarts Redux",
-      "Create: Sky",
-      "Realistic Waves"
+      "Book of Dragons",
+      "FAUNA Engine",
+      "Small Ships"
     ],
     "removed": [
-      "Another Furniture",
-      "Carry On",
-      "Citadel",
-      "Cyclops Core",
-      "Diorama",
-      "EvilCraft",
-      "Hands-On Furniture",
-      "Jade 🔍",
-      "Jauml",
-      "Mouse Tweaks",
-      "Remnants | Skills and Powers",
-      "Sodium/Embeddium Dynamic Lights",
-      "Toni's Immersive Lanterns",
-      "Wavify",
-      "YUNG's API (NeoForge) [1.20.4-1.21.1 ONLY]",
-      "YUNG's Better Mineshafts (NeoForge) [1.20.4 - 1.21.1 ONLY]"
+      "MCA Reborn [Fabric/Forge]",
+      "Saint's Dragons - Unofficial Ivy Reskin & Dialogue"
     ],
     "updated": [],
     "loaderChanged": false,
@@ -163,6 +149,15 @@
       "size": 22338157,
       "url": "https://edge.forgecdn.net/files/8288/121/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
       "projectId": 220318
+    },
+    {
+      "file": "bookofdragons-1.4.2-1.21.1.jar",
+      "name": "Book of Dragons",
+      "sha1": "71a874cb55e5b2a9072e9e7639ad4ccb0e12a096",
+      "size": 13711192,
+      "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/71a874cb55-bookofdragons-1.4.2-1.21.1.jar",
+      "projectId": 1413424,
+      "hosted": true
     },
     {
       "file": "chat_heads-0.15.7-neoforge-1.21.jar",
@@ -342,6 +337,15 @@
       "projectId": 398521
     },
     {
+      "file": "faunaengine-1.3-1.21.1-neoforge.jar",
+      "name": "FAUNA Engine",
+      "sha1": "6895a5e4324930dd9538cff249fde2e434f67e58",
+      "size": 3819422,
+      "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/6895a5e432-faunaengine-1.3-1.21.1-neoforge.jar",
+      "projectId": 1766276,
+      "hosted": true
+    },
+    {
       "file": "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
       "name": "forgified-fabric-api-0.116.15+2.3.6+1.21.1",
       "sha1": "1fe1ca9f440cd30c86186e42505694b70ececc11",
@@ -512,14 +516,6 @@
       "projectId": 363569
     },
     {
-      "file": "mca-neoforge-7.7.36-beta.3+1.21.1.jar",
-      "name": "MCA Reborn [Fabric/Forge]",
-      "sha1": "837241e4da732733c307b7385e14d9ec8e93182f",
-      "size": 12141510,
-      "url": "https://edge.forgecdn.net/files/8658/484/mca-neoforge-7.7.36-beta.3%2b1.21.1.jar",
-      "projectId": 535291
-    },
-    {
       "file": "melody_neoforge_1.0.10_MC_1.21.jar",
       "name": "Melody",
       "sha1": "e83052a92c4ca0016bcfe7f0207273983dc84698",
@@ -641,20 +637,20 @@
       "projectId": 570073
     },
     {
-      "file": "Malfoyd_Saints_Dragons_unoffical_upd2_bugfix.jar",
-      "name": "Saint's Dragons - Unofficial Ivy Reskin & Dialogue",
-      "sha1": "c5bc5dcafd70af19fd86b44481c14f9c6461e9c4",
-      "size": 29043377,
-      "url": "https://edge.forgecdn.net/files/9446/683/Malfoyd_Saints_Dragons_unoffical_upd2_bugfix.jar",
-      "projectId": 1739788
-    },
-    {
       "file": "voicechat-neoforge-1.21.1-2.6.22.jar",
       "name": "Simple Voice Chat",
       "sha1": "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0",
       "size": 4918442,
       "url": "https://edge.forgecdn.net/files/8601/207/voicechat-neoforge-1.21.1-2.6.22.jar",
       "projectId": 416089
+    },
+    {
+      "file": "smallships-neoforge-1.21.1-2.0.2.jar",
+      "name": "Small Ships",
+      "sha1": "4d5235f78d94a0feddb58d27546350ca3c999f1e",
+      "size": 2815793,
+      "url": "https://edge.forgecdn.net/files/9205/243/smallships-neoforge-1.21.1-2.0.2.jar",
+      "projectId": 450659
     },
     {
       "file": "sophisticatedbackpacks-1.21.1-3.26.21.2249.jar",
