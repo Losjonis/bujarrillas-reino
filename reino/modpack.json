@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "publishedAt": "2026-12-16T21:55:26.150Z",
+  "version": 5,
+  "publishedAt": "2026-12-16T22:06:22.482Z",
   "minecraft": "1.21.1",
   "loader": {
     "name": "neoforge",
@@ -9,17 +9,17 @@
   },
   "minLauncher": null,
   "overrides": {
-    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-7bcd0543f4e7.zip",
-    "sha1": "cc0d3b1e88fee0f8421b6b496d98d6b7f4e34405",
-    "contentSha": "7bcd0543f4e72065c34d359aee4d53b1f7e430dc",
+    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-a8442ed7e07f.zip",
+    "sha1": "ed249443233c063757d4c31f4940839758322b39",
+    "contentSha": "a8442ed7e07f0878ecc8f89b368eea8bf5fa0613",
     "files": 290
   },
   "changelog": {
-    "note": "Adiós a los tirones: se retira Interactive Foliage (las plantas que se movían), que reconstruía el mundo sin parar y bajaba los FPS a 14 en el servidor.",
-    "added": [],
-    "removed": [
-      "Interactive Foliage"
+    "note": "Vuelve Diorama, el mapa y minimapa del reino. Si notas tirones, desactiva el minimapa en sus ajustes y abre el mapa solo cuando lo necesites.",
+    "added": [
+      "Diorama"
     ],
+    "removed": [],
     "updated": [],
     "loaderChanged": false,
     "config": true
@@ -250,6 +250,14 @@
       "size": 1267066,
       "url": "https://edge.forgecdn.net/files/9806/965/diegesis-neoforge-1.21.1-1.0.0-beta.19.3.jar",
       "projectId": 1790227
+    },
+    {
+      "file": "diorama-0.9.0-neoforge-1.21.1.jar",
+      "name": "Diorama",
+      "sha1": "74de239a8158a6d713321e8d4a1441f0b2fb5726",
+      "size": 1288272,
+      "url": "https://edge.forgecdn.net/files/9545/990/diorama-0.9.0-neoforge-1.21.1.jar",
+      "projectId": 1748961
     },
     {
       "file": "doubledoors-1.21.1-7.5.jar",
