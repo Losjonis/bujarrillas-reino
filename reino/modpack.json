@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "publishedAt": "2026-12-16T20:51:32.500Z",
+  "version": 4,
+  "publishedAt": "2026-12-16T21:55:26.150Z",
   "minecraft": "1.21.1",
   "loader": {
     "name": "neoforge",
@@ -9,21 +9,16 @@
   },
   "minLauncher": null,
   "overrides": {
-    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-02375a55c0fc.zip",
-    "sha1": "1232f234da149d2353c1f22244b48da38715dd9a",
-    "contentSha": "02375a55c0fc005946b4eb9edb3a033e02173378",
+    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-7bcd0543f4e7.zip",
+    "sha1": "cc0d3b1e88fee0f8421b6b496d98d6b7f4e34405",
+    "contentSha": "7bcd0543f4e72065c34d359aee4d53b1f7e430dc",
     "files": 290
   },
   "changelog": {
-    "note": "¡Zarpan los barcos! Llegan Small Ships para navegar el archipiélago y los dragones de Book of Dragons (con FAUNA Engine). Se retiran MCA Reborn y Saint's Dragons.",
-    "added": [
-      "Book of Dragons",
-      "FAUNA Engine",
-      "Small Ships"
-    ],
+    "note": "Adiós a los tirones: se retira Interactive Foliage (las plantas que se movían), que reconstruía el mundo sin parar y bajaba los FPS a 14 en el servidor.",
+    "added": [],
     "removed": [
-      "MCA Reborn [Fabric/Forge]",
-      "Saint's Dragons - Unofficial Ivy Reskin & Dialogue"
+      "Interactive Foliage"
     ],
     "updated": [],
     "loaderChanged": false,
@@ -418,14 +413,6 @@
       "size": 213853,
       "url": "https://edge.forgecdn.net/files/6423/863/Iceberg-1.21.1-neoforge-1.3.2.jar",
       "projectId": 520110
-    },
-    {
-      "file": "mc2_interactivefoliage-2.2.1-neoforge+1.21.1.jar",
-      "name": "Interactive Foliage",
-      "sha1": "1e70903ffe380bf864a9811a5e4d4acd76994759",
-      "size": 381069,
-      "url": "https://edge.forgecdn.net/files/9260/830/mc2_interactivefoliage-2.2.1-neoforge%2b1.21.1.jar",
-      "projectId": 1560873
     },
     {
       "file": "Highlighter-1.21-neoforge-1.1.11.jar",
