@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "publishedAt": "2026-12-23T18:52:10.389Z",
+  "version": 8,
+  "publishedAt": "2026-12-23T23:15:50.520Z",
   "minecraft": "1.21.1",
   "loader": {
     "name": "neoforge",
@@ -9,21 +9,18 @@
   },
   "minLauncher": null,
   "overrides": {
-    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-91556767784d.zip",
-    "sha1": "38c99f799eaa8e928cc50b80dd03f6db66aecc3e",
-    "contentSha": "91556767784d33e601d2b87247daa5d177ffde0f",
+    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-f99652a59dbb.zip",
+    "sha1": "1b314d6f3d6945079a0529ce37a168d5f53d11f9",
+    "contentSha": "f99652a59dbb00077c38f03ce3e8ae0a31942b59",
     "files": 291
   },
   "changelog": {
     "note": "",
-    "added": [
-      "protogemas-1.1.0"
-    ],
-    "removed": [
-      "protogemas-1.0.0"
-    ],
+    "added": [],
+    "removed": [],
     "updated": [],
-    "loaderChanged": false
+    "loaderChanged": false,
+    "config": true
   },
   "mods": [
     {
