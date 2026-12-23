@@ -1,6 +1,6 @@
 {
-  "version": 6,
-  "publishedAt": "2026-12-23T18:43:46.535Z",
+  "version": 7,
+  "publishedAt": "2026-12-23T18:52:10.389Z",
   "minecraft": "1.21.1",
   "loader": {
     "name": "neoforge",
@@ -17,12 +17,13 @@
   "changelog": {
     "note": "",
     "added": [
+      "protogemas-1.1.0"
+    ],
+    "removed": [
       "protogemas-1.0.0"
     ],
-    "removed": [],
     "updated": [],
-    "loaderChanged": false,
-    "config": true
+    "loaderChanged": false
   },
   "mods": [
     {
@@ -600,11 +601,11 @@
       "projectId": 638111
     },
     {
-      "file": "protogemas-1.0.0.jar",
-      "name": "protogemas-1.0.0",
-      "sha1": "aa9c76e42a9303142f9364828fefd358b472128a",
-      "size": 15138,
-      "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/aa9c76e42a-protogemas-1.0.0.jar",
+      "file": "protogemas-1.1.0.jar",
+      "name": "protogemas-1.1.0",
+      "sha1": "a1be19b460beb23db4bccac9cbdf845b22385b02",
+      "size": 22330,
+      "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/a1be19b460-protogemas-1.1.0.jar",
       "projectId": null,
       "hosted": true
     },
