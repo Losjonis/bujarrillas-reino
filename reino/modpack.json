@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "publishedAt": "2026-12-16T22:06:22.482Z",
+  "version": 6,
+  "publishedAt": "2026-12-23T18:43:46.535Z",
   "minecraft": "1.21.1",
   "loader": {
     "name": "neoforge",
@@ -9,15 +9,15 @@
   },
   "minLauncher": null,
   "overrides": {
-    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-a8442ed7e07f.zip",
-    "sha1": "ed249443233c063757d4c31f4940839758322b39",
-    "contentSha": "a8442ed7e07f0878ecc8f89b368eea8bf5fa0613",
-    "files": 290
+    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-91556767784d.zip",
+    "sha1": "38c99f799eaa8e928cc50b80dd03f6db66aecc3e",
+    "contentSha": "91556767784d33e601d2b87247daa5d177ffde0f",
+    "files": 291
   },
   "changelog": {
-    "note": "Vuelve Diorama, el mapa y minimapa del reino. Si notas tirones, desactiva el minimapa en sus ajustes y abre el mapa solo cuando lo necesites.",
+    "note": "",
     "added": [
-      "Diorama"
+      "protogemas-1.0.0"
     ],
     "removed": [],
     "updated": [],
@@ -598,6 +598,15 @@
       "size": 62031,
       "url": "https://edge.forgecdn.net/files/6372/979/Prism-1.21.1-neoforge-1.0.11.jar",
       "projectId": 638111
+    },
+    {
+      "file": "protogemas-1.0.0.jar",
+      "name": "protogemas-1.0.0",
+      "sha1": "aa9c76e42a9303142f9364828fefd358b472128a",
+      "size": 15138,
+      "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/aa9c76e42a-protogemas-1.0.0.jar",
+      "projectId": null,
+      "hosted": true
     },
     {
       "file": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
