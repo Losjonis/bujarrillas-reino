@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "publishedAt": "2026-12-23T23:15:50.520Z",
+  "version": 9,
+  "publishedAt": "2026-12-23T23:38:29.591Z",
   "minecraft": "1.21.1",
   "loader": {
     "name": "neoforge",
@@ -16,11 +16,12 @@
   },
   "changelog": {
     "note": "",
-    "added": [],
+    "added": [
+      "Epic Structures: Villages"
+    ],
     "removed": [],
     "updated": [],
-    "loaderChanged": false,
-    "config": true
+    "loaderChanged": false
   },
   "mods": [
     {
@@ -296,6 +297,14 @@
       "size": 188553,
       "url": "https://edge.forgecdn.net/files/9524/632/emf_compat_core_neoforge_1.21.1_2.4.0.jar",
       "projectId": 1605113
+    },
+    {
+      "file": "Epic-Villages-2.0.1.jar",
+      "name": "Epic Structures: Villages",
+      "sha1": "ae47ce9479a0abbf6dab0aaf7db94b9601faa1ae",
+      "size": 18739559,
+      "url": "https://edge.forgecdn.net/files/10017/371/Epic-Villages-2.0.1.jar",
+      "projectId": 1308486
     },
     {
       "file": "FallingTree-1.21.1-1.21.1.11.jar",
