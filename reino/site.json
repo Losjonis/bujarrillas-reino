@@ -1,5 +1,33 @@
 {
   "serverHost": "bujarrillas.jonis.es",
   "serverPort": 25690,
-  "background": null
+  "background": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-2ce0ec9a6c69.png",
+  "backgrounds": [
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-2ce0ec9a6c69.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-1aabaa2a87ea.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-ebeb22c68a67.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-18146ecaa42c.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-5d68264c0127.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-3b15e0c2096f.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-11619dd2bc53.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-33b6cff6c6c6.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-2d0e4c825ecf.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-08ae0dd72226.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-09409ccd7884.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-a9320cdfe6eb.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-842f60a08d0b.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-4a67f1b19a56.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-e551cfc674ae.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-df4f44a34709.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-8aa349ccdd83.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-e79ed37be200.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-030207d38fda.jpg",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-6dca6148e7ba.jpg",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-72eba4403f2c.jpg",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-5cd396bc94b0.jpg",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-2955330eea24.jpg",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-4a2d1b86cca7.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-ccd28f96c5d9.png",
+    "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/fondo-c91c062c238b.png"
+  ]
 }
