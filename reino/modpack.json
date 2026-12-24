@@ -1,6 +1,6 @@
 {
-  "version": 10,
-  "publishedAt": "2026-12-23T23:51:53.432Z",
+  "version": 11,
+  "publishedAt": "2026-12-24T15:05:46.649Z",
   "minecraft": "1.21.1",
   "loader": {
     "name": "neoforge",
@@ -9,29 +9,18 @@
   },
   "minLauncher": null,
   "overrides": {
-    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-80ed0cff035b.zip",
-    "sha1": "08191b7c88b15016aa09bd3de0796d7df6899f63",
-    "contentSha": "80ed0cff035b4b308c15aeef59361bfe01c7d306",
-    "files": 299
+    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-f64f72349384.zip",
+    "sha1": "39fc22b8c0f0d0c6417a6738e4df413c94ba35a8",
+    "contentSha": "f64f7234938493e37c2787cfec78d975e7451918",
+    "files": 304
   },
   "changelog": {
-    "note": "¡Ya se pueden usar shaders! Llegan Iris y Sodium (sustituyen a Embeddium) y Kingdoms: Villager Retaliation. Los shaders son opcionales: mete el .zip en la carpeta Shaders del launcher y actívalo en Ajustes de vídeo. Bajan los FPS.",
+    "note": "",
     "added": [
-      "Iris Shaders",
-      "Kingdoms: Villager Retaliation!",
-      "Sodium",
-      "toucanLib"
+      "villager-retaliation-es-1.0.0"
     ],
-    "removed": [
-      "Embeddium"
-    ],
-    "updated": [
-      {
-        "name": "Iceberg [Neo/Forge]",
-        "from": "Iceberg-1.21.1-neoforge-1.3.2.jar",
-        "to": "Iceberg-1.21.1-neoforge-1.3.3.jar"
-      }
-    ],
+    "removed": [],
+    "updated": [],
     "loaderChanged": false,
     "config": true
   },
@@ -778,6 +767,15 @@
       "size": 6276522,
       "url": "https://edge.forgecdn.net/files/6533/725/txnilib-neoforge-1.0.24-1.21.1.jar",
       "projectId": 1104882
+    },
+    {
+      "file": "villager-retaliation-es-1.0.0.jar",
+      "name": "villager-retaliation-es-1.0.0",
+      "sha1": "1a3b5a5b6b896645905c029fbc55db5e58527bf4",
+      "size": 2361204,
+      "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/1a3b5a5b6b-villager-retaliation-es-1.0.0.jar",
+      "projectId": null,
+      "hosted": true
     },
     {
       "file": "waystones-neoforge-1.21.1-21.1.46.jar",
