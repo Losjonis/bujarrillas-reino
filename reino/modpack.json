@@ -1,6 +1,6 @@
 {
-  "version": 11,
-  "publishedAt": "2026-12-24T15:05:46.649Z",
+  "version": 12,
+  "publishedAt": "2026-12-24T18:15:01.078Z",
   "minecraft": "1.21.1",
   "loader": {
     "name": "neoforge",
@@ -9,15 +9,20 @@
   },
   "minLauncher": null,
   "overrides": {
-    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-f64f72349384.zip",
-    "sha1": "39fc22b8c0f0d0c6417a6738e4df413c94ba35a8",
-    "contentSha": "f64f7234938493e37c2787cfec78d975e7451918",
+    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-45ce78fdd4e3.zip",
+    "sha1": "51fc13745a7b71d9aecad54ca0660e5be41df901",
+    "contentSha": "45ce78fdd4e3d9ce693e45355f66b219ff072901",
     "files": 304
   },
   "changelog": {
     "note": "",
     "added": [
-      "villager-retaliation-es-1.0.0"
+      "Cinematic Respawn",
+      "Immersive Fishing: Cinematic Camera & Rare Catches (Starcatcher compatible)",
+      "Sophisticated Backpacks Cinematic Interactions",
+      "WATERMeDIA: Binaries",
+      "WATERMeDIA: Multimedia API",
+      "WATERViSION: Videoplayer"
     ],
     "removed": [],
     "updated": [],
@@ -169,6 +174,14 @@
       "size": 1009597,
       "url": "https://edge.forgecdn.net/files/9220/261/CinematicInteraction-NeoForge-1.21.1-0.18.2.jar",
       "projectId": 1743441
+    },
+    {
+      "file": "cinematic_respawn-1.21.1-neoforge-1.5.0.jar",
+      "name": "Cinematic Respawn",
+      "sha1": "67867848629125e18c194d1c56ac098d368e5810",
+      "size": 39805,
+      "url": "https://edge.forgecdn.net/files/9682/125/cinematic_respawn-1.21.1-neoforge-1.5.0.jar",
+      "projectId": 1579853
     },
     {
       "file": "citadel-1.21.1-2.7.6.jar",
@@ -421,6 +434,14 @@
       "size": 212936,
       "url": "https://edge.forgecdn.net/files/10170/717/Iceberg-1.21.1-neoforge-1.3.3.jar",
       "projectId": 520110
+    },
+    {
+      "file": "immersivefishing-neoforge-mc1.21.1-0.1.8.jar",
+      "name": "Immersive Fishing: Cinematic Camera & Rare Catches (Starcatcher compatible)",
+      "sha1": "c4913ec5d26f5e6b87add465d715cf782d474a59",
+      "size": 89091,
+      "url": "https://edge.forgecdn.net/files/10296/149/immersivefishing-neoforge-mc1.21.1-0.1.8.jar",
+      "projectId": 1804770
     },
     {
       "file": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
@@ -689,6 +710,15 @@
       "projectId": 422301
     },
     {
+      "file": "backpackcinematic-1.3.2.jar",
+      "name": "Sophisticated Backpacks Cinematic Interactions",
+      "sha1": "c25f4d599ecf4c8edbe0787b4c782c8dbf82e5b6",
+      "size": 292162,
+      "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/c25f4d599e-backpackcinematic-1.3.2.jar",
+      "projectId": 1808159,
+      "hosted": true
+    },
+    {
       "file": "sophisticatedcore-1.21.1-1.5.35.2473.jar",
       "name": "Sophisticated Core",
       "sha1": "a881afeeadfa9f0078dad6bc77dce3f0b422b954",
@@ -776,6 +806,30 @@
       "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/1a3b5a5b6b-villager-retaliation-es-1.0.0.jar",
       "projectId": null,
       "hosted": true
+    },
+    {
+      "file": "watermedia_binaries-3.0.4.jar",
+      "name": "WATERMeDIA: Binaries",
+      "sha1": "351b4a0af4f304da9607ad8fa8a1421dd6047536",
+      "size": 152516392,
+      "url": "https://edge.forgecdn.net/files/9982/52/watermedia_binaries-3.0.4.jar",
+      "projectId": 1029438
+    },
+    {
+      "file": "watermedia-3.0.4.jar",
+      "name": "WATERMeDIA: Multimedia API",
+      "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
+      "size": 3481766,
+      "url": "https://edge.forgecdn.net/files/9982/138/watermedia-3.0.4.jar",
+      "projectId": 869524
+    },
+    {
+      "file": "watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
+      "name": "WATERViSION: Videoplayer",
+      "sha1": "3fc5620a518583b8a7ea293a6d79584861e75335",
+      "size": 78233,
+      "url": "https://edge.forgecdn.net/files/7043/267/watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
+      "projectId": 1167473
     },
     {
       "file": "waystones-neoforge-1.21.1-21.1.46.jar",
