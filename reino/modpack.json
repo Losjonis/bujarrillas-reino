@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "publishedAt": "2026-12-24T18:15:01.078Z",
+  "version": 13,
+  "publishedAt": "2026-12-24T18:25:49.177Z",
   "minecraft": "1.21.1",
   "loader": {
     "name": "neoforge",
@@ -9,23 +9,27 @@
   },
   "minLauncher": null,
   "overrides": {
-    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-45ce78fdd4e3.zip",
-    "sha1": "51fc13745a7b71d9aecad54ca0660e5be41df901",
-    "contentSha": "45ce78fdd4e3d9ce693e45355f66b219ff072901",
-    "files": 304
+    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-010b21ceffe9.zip",
+    "sha1": "5e702252a7a3bc73acb54ee47e7b1cf8cdffa692",
+    "contentSha": "010b21ceffe9615b406d99bfba2f4d01927db96d",
+    "files": 305
   },
   "changelog": {
     "note": "",
     "added": [
-      "Cinematic Respawn",
-      "Immersive Fishing: Cinematic Camera & Rare Catches (Starcatcher compatible)",
+      "ConditionalVideos"
+    ],
+    "removed": [
       "Sophisticated Backpacks Cinematic Interactions",
-      "WATERMeDIA: Binaries",
-      "WATERMeDIA: Multimedia API",
       "WATERViSION: Videoplayer"
     ],
-    "removed": [],
-    "updated": [],
+    "updated": [
+      {
+        "name": "Architectury API",
+        "from": "architectury-13.0.11-neoforge.jar",
+        "to": "architectury-13.0.12-neoforge.jar"
+      }
+    ],
     "loaderChanged": false,
     "config": true
   },
@@ -103,11 +107,11 @@
       "projectId": 60028
     },
     {
-      "file": "architectury-13.0.11-neoforge.jar",
+      "file": "architectury-13.0.12-neoforge.jar",
       "name": "Architectury API",
-      "sha1": "008656a0702801174b8ec245ed7aad1921d6e9f1",
-      "size": 584734,
-      "url": "https://edge.forgecdn.net/files/8492/726/architectury-13.0.11-neoforge.jar",
+      "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+      "size": 584731,
+      "url": "https://edge.forgecdn.net/files/9608/861/architectury-13.0.12-neoforge.jar",
       "projectId": 419699
     },
     {
@@ -214,6 +218,15 @@
       "size": 422658,
       "url": "https://edge.forgecdn.net/files/7515/858/comforts-neoforge-9.0.5%2b1.21.1.jar",
       "projectId": 276951
+    },
+    {
+      "file": "conditionalvideos-neoforge-1.21.1-1.6.1.jar",
+      "name": "ConditionalVideos",
+      "sha1": "ed9a6f5e3fae0caf675c6269044d37635651c5a2",
+      "size": 435743,
+      "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/ed9a6f5e3f-conditionalvideos-neoforge-1.21.1-1.6.1.jar",
+      "projectId": 1521845,
+      "hosted": true
     },
     {
       "file": "tombstone-neoforge-1.21.1-9.5.6.jar",
@@ -710,15 +723,6 @@
       "projectId": 422301
     },
     {
-      "file": "backpackcinematic-1.3.2.jar",
-      "name": "Sophisticated Backpacks Cinematic Interactions",
-      "sha1": "c25f4d599ecf4c8edbe0787b4c782c8dbf82e5b6",
-      "size": 292162,
-      "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/c25f4d599e-backpackcinematic-1.3.2.jar",
-      "projectId": 1808159,
-      "hosted": true
-    },
-    {
       "file": "sophisticatedcore-1.21.1-1.5.35.2473.jar",
       "name": "Sophisticated Core",
       "sha1": "a881afeeadfa9f0078dad6bc77dce3f0b422b954",
@@ -822,14 +826,6 @@
       "size": 3481766,
       "url": "https://edge.forgecdn.net/files/9982/138/watermedia-3.0.4.jar",
       "projectId": 869524
-    },
-    {
-      "file": "watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
-      "name": "WATERViSION: Videoplayer",
-      "sha1": "3fc5620a518583b8a7ea293a6d79584861e75335",
-      "size": 78233,
-      "url": "https://edge.forgecdn.net/files/7043/267/watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
-      "projectId": 1167473
     },
     {
       "file": "waystones-neoforge-1.21.1-21.1.46.jar",
