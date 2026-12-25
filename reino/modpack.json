@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "publishedAt": "2026-12-25T18:34:26.134Z",
+  "version": 15,
+  "publishedAt": "2026-12-25T18:45:03.367Z",
   "minecraft": "1.21.1",
   "loader": {
     "name": "neoforge",
@@ -17,11 +17,9 @@
   "changelog": {
     "note": "",
     "added": [
-      "protogemas-1.2.0"
+      "customnpcs-es-1.0.0"
     ],
-    "removed": [
-      "protogemas-1.1.0"
-    ],
+    "removed": [],
     "updated": [],
     "loaderChanged": false
   },
@@ -252,6 +250,15 @@
       "size": 410690,
       "url": "https://edge.forgecdn.net/files/6529/130/curios-neoforge-9.5.1%2b1.21.1.jar",
       "projectId": 309927
+    },
+    {
+      "file": "customnpcs-es-1.0.0.jar",
+      "name": "customnpcs-es-1.0.0",
+      "sha1": "0438e5c700da67e4fd798f2e6d4855e15a008242",
+      "size": 1923,
+      "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/0438e5c700-customnpcs-es-1.0.0.jar",
+      "projectId": null,
+      "hosted": true
     },
     {
       "file": "CustomNPCs-Unofficial-NeoForge-1.21.1.20251230.jar",
