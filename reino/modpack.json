@@ -1,6 +1,6 @@
 {
-  "version": 15,
-  "publishedAt": "2026-12-25T18:45:03.367Z",
+  "version": 16,
+  "publishedAt": "2026-12-27T00:16:41.686Z",
   "minecraft": "1.21.1",
   "loader": {
     "name": "neoforge",
@@ -9,19 +9,20 @@
   },
   "minLauncher": null,
   "overrides": {
-    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-010b21ceffe9.zip",
-    "sha1": "5e702252a7a3bc73acb54ee47e7b1cf8cdffa692",
-    "contentSha": "010b21ceffe9615b406d99bfba2f4d01927db96d",
-    "files": 305
+    "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-51aecf716bf4.zip",
+    "sha1": "825ea4a6395a9e65d7eee76b2c94ca77a340303c",
+    "contentSha": "51aecf716bf4f8066b3983114e9047a1b378c581",
+    "files": 309
   },
   "changelog": {
     "note": "",
     "added": [
-      "customnpcs-es-1.0.0"
+      "spark-1.10.124-neoforge"
     ],
     "removed": [],
     "updated": [],
-    "loaderChanged": false
+    "loaderChanged": false,
+    "config": true
   },
   "mods": [
     {
@@ -736,6 +737,15 @@
       "size": 204230,
       "url": "https://edge.forgecdn.net/files/9279/974/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
       "projectId": 535489
+    },
+    {
+      "file": "spark-1.10.124-neoforge.jar",
+      "name": "spark-1.10.124-neoforge",
+      "sha1": "9430cc2ab64ff89d698be593769fb9f9ee4efae6",
+      "size": 3642581,
+      "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/9430cc2ab6-spark-1.10.124-neoforge.jar",
+      "projectId": null,
+      "hosted": true
     },
     {
       "file": "supplementaries-1.21.1-4.0.2-neoforge.jar",
