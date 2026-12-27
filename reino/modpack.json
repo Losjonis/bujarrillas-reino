@@ -1,13 +1,13 @@
 {
-  "version": 16,
-  "publishedAt": "2026-12-27T00:16:41.686Z",
+  "version": 17,
+  "publishedAt": "2026-12-27T00:17:58.078Z",
   "minecraft": "1.21.1",
   "loader": {
     "name": "neoforge",
     "version": "21.1.265",
     "id": "neoforge-21.1.265"
   },
-  "minLauncher": null,
+  "minLauncher": "1.2.8",
   "overrides": {
     "url": "https://github.com/Losjonis/bujarrillas-reino/releases/download/reino-archivos/config-51aecf716bf4.zip",
     "sha1": "825ea4a6395a9e65d7eee76b2c94ca77a340303c",
@@ -16,13 +16,10 @@
   },
   "changelog": {
     "note": "",
-    "added": [
-      "spark-1.10.124-neoforge"
-    ],
+    "added": [],
     "removed": [],
     "updated": [],
-    "loaderChanged": false,
-    "config": true
+    "loaderChanged": false
   },
   "mods": [
     {
