@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "publishedAt": "2026-12-29T16:09:46.476Z",
+  "version": 19,
+  "publishedAt": "2026-12-29T22:05:29.730Z",
   "minecraft": "1.21.1",
   "loader": {
     "name": "neoforge",
@@ -17,12 +17,12 @@
   "changelog": {
     "note": "",
     "added": [
-      "bookofdragons-es-1.0.0"
+      "Portable Mobs",
+      "SuperMartijn642's Core Lib"
     ],
     "removed": [],
     "updated": [],
-    "loaderChanged": false,
-    "config": true
+    "loaderChanged": false
   },
   "mods": [
     {
@@ -651,6 +651,14 @@
       "projectId": 658587
     },
     {
+      "file": "portablemobs-1.2.1-neoforge-mc1.21.jar",
+      "name": "Portable Mobs",
+      "sha1": "7b487d3af24ba6e652059f70de0f09286e49798b",
+      "size": 97461,
+      "url": "https://edge.forgecdn.net/files/5717/748/portablemobs-1.2.1-neoforge-mc1.21.jar",
+      "projectId": 503922
+    },
+    {
       "file": "Prism-1.21.1-neoforge-1.0.11.jar",
       "name": "Prism [Neo/Forge]",
       "sha1": "1ae6f7be2ba8f963344dbf27e552920a7bc7a35f",
@@ -754,6 +762,14 @@
       "size": 3642581,
       "url": "https://edge.forgecdn.net/files/6225/208/spark-1.10.124-neoforge.jar",
       "projectId": 361579
+    },
+    {
+      "file": "supermartijn642corelib-1.1.30-neoforge-mc1.21.jar",
+      "name": "SuperMartijn642's Core Lib",
+      "sha1": "941f91ca66013b1d605b7968c455e1c76fe3e8ab",
+      "size": 595774,
+      "url": "https://edge.forgecdn.net/files/10612/270/supermartijn642corelib-1.1.30-neoforge-mc1.21.jar",
+      "projectId": 454372
     },
     {
       "file": "supplementaries-1.21.1-4.0.2-neoforge.jar",
